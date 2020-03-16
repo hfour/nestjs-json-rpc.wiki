@@ -1,0 +1,1 @@
+Welcome to the nestjs-json-rpc documentation! This section is still WIP.
