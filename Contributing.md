@@ -1,0 +1,1 @@
+A guide to contributing to the nestjs-json-rpc repository. This section is still WIP.
