@@ -2,5 +2,5 @@ Welcome to the nestjs-json-rpc wiki!
 
 Use these links to quickly jump to wiki page:
 
-- [Docs](Docs)
+- [Documentation](Documentation)
 - [Contributing](Contributing)
